@@ -1,0 +1,9 @@
+apiVersion: v1
+data:
+  APP_COLOR: blue
+  APP_ENV: production
+  APP_version: "1.0"
+kind: ConfigMap
+metadata:
+  creationTimestamp: null
+  name: app-config
